@@ -26,7 +26,8 @@ Instalação e execução dos primeiros arquivos em Python
 - [X] Criação de arquivos.py e .ipnyb
 - [X] Breve apresentação do Jupyter Notebook
 - [X] Breve apresentação do Google Colab
-- [X] Gerenciador de dependências do Python
+- [X] Gerenciador de dependências do Python com PIP
+- [X] Versionamento de Código com Git e Github
 ---
 
 ---
