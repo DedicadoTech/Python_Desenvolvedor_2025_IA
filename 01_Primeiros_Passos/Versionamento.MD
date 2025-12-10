@@ -54,9 +54,60 @@ O git foi criado com o objetivo de gerenciar de forma eficaz versões de um arqu
 git config --global user.name "seu_nome"
 git config --global user.email "email"
 ```
+## comandos usuais
+### Inciando um novo repositório git
+Cria uma subpasta que contém todos os arquivos necessários para rastrar o gistório de alterações
+```shell
+git init
+```
+### Adicionando arquivos ao Staging área
 
+add arquivos ao Staging
+```shell
+git add nome_do_arquivo.ext
+```
+add todos os arquivos ao Staging
+```shell
+git add .
+```
+Adiciona o diretório
+```shell
+git add meu_diretorio
+```
 ---
+### Salvando as mudanças na linha do tempo do repositório
+comittar um arquivo
+```shell
+git commit meu arquivo.txt
+```
+comitar vários arquivos
+```shell
+git commit meu_arquivo.txt meu_outr_arquivo.txt
+```
+### sincronia o repositório local com o bando de dados remoto (github)
+Baixa contéudo de um repositório remoto
+```shell
+git pull origin nome_da_branch
+```
 
+### Cria uma cópia do repositório remoto na máquina local
+```shell
+git clone URL_do_Repositório
+```
+
+### informações sobre o estado atual do repositório
+```shell
+git status
+```
+### remover arquivos do diretório atual e do índice (staging)
+
+```shell
+git rm nome do arquivo
+```
+### Salvar mudanças que ainda não foram comitadas
+```shell
+git stash
+```
 ## 🔗 Links Relacionados
 
 - [[git]]
